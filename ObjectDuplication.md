@@ -18,7 +18,7 @@ TakelabTools => ObjectDuplication<br>
 
 
 ## 改良点
-
+100個以上複製する際に警告を表示<br>
 
 ## バグ
 25/01/10時点なし　
