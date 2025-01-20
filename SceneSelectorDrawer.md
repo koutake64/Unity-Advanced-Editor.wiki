@@ -5,7 +5,7 @@
 
 ## 使い方
  プログラムでプルダウン化したい変数に
-[SerializeField, SceneSelector] sceneChange; <br>
+[SerializeField, _**SceneSelector**_] sceneChange; <br>
 を追加
 
 ### 追加方法
